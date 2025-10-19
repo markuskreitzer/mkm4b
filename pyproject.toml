@@ -1,0 +1,10 @@
+[project]
+name = "mkm4b"
+version = "0.1.0"
+description = "Fast command-line utility to convert audio files to M4B audiobook format"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+mkm4b = "mkm4b.cli:main"
